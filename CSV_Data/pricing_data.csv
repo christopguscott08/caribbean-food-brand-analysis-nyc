@@ -1,0 +1,83 @@
+﻿NYC Product Pricing Data,,,,,,,,,,
+75 price observations  |  5 brands  |  5 stores  |  Brooklyn & Bronx  |  Collected June 2026,,,,,,,,,,
+,,,,,,,,,,
+Brand,Product Name,Category,Size,Price ($),Store,Borough,Neighborhood,Price Per Oz ($),Source Websites,Date Collected
+Grace Foods,Coconut Milk,Beverage,13.5 oz,$2.49,Food Bazaar,Brooklyn,Flatbush,$0.184,Food Bazaar,2026-06-07
+Grace Foods,Corned Beef,Canned Meat,12 oz,$5.99,Food Bazaar,Brooklyn,Flatbush,$0.499,Food Bazaar,2026-06-07
+Grace Foods,Ackee,Canned Food,19 oz,$9.99,Food Bazaar,Brooklyn,Flatbush,$0.526,Food Bazaar,2026-06-07
+Grace Foods,Callaloo,Canned Vegetable,19 oz,$3.99,Food Bazaar,Brooklyn,Flatbush,$0.210,Food Bazaar,2026-06-07
+Grace Foods,Jerk Seasoning,Seasoning,10 oz,$4.49,Food Bazaar,Brooklyn,Flatbush,$0.449,Food Bazaar,2026-06-07
+Grace Foods,Coconut Milk,Beverage,13.5 oz,$2.79,Western Beef,Bronx,Wakefield,$0.207,Western Beef,2026-06-07
+Grace Foods,Corned Beef,Canned Meat,12 oz,$6.29,Western Beef,Bronx,Wakefield,$0.524,Western Beef,2026-06-07
+Grace Foods,Ackee,Canned Food,19 oz,$10.49,Western Beef,Bronx,Wakefield,$0.552,Western Beef,2026-06-07
+Grace Foods,Callaloo,Canned Vegetable,19 oz,$4.29,Western Beef,Bronx,Wakefield,$0.226,Western Beef,2026-06-07
+Grace Foods,Jerk Seasoning,Seasoning,10 oz,$4.99,Western Beef,Bronx,Wakefield,$0.499,Western Beef,2026-06-07
+Grace Foods,Coconut Milk,Beverage,13.5 oz,$2.69,Key Food,Brooklyn,Crown Heights,$0.199,Key Food,2026-06-07
+Grace Foods,Corned Beef,Canned Meat,12 oz,$6.19,Key Food,Brooklyn,Crown Heights,$0.516,Key Food,2026-06-07
+Grace Foods,Ackee,Canned Food,19 oz,$10.29,Key Food,Brooklyn,Crown Heights,$0.542,Key Food,2026-06-07
+Grace Foods,Callaloo,Canned Vegetable,19 oz,$4.19,Key Food,Brooklyn,Crown Heights,$0.221,Key Food,2026-06-07
+Grace Foods,Jerk Seasoning,Seasoning,10 oz,$4.79,Key Food,Brooklyn,Crown Heights,$0.479,Key Food,2026-06-07
+Walkerswood,Traditional Jerk Seasoning,Seasoning,10 oz,$5.49,Food Bazaar,Brooklyn,Flatbush,$0.549,Food Bazaar,2026-06-07
+Walkerswood,Scotch Bonnet Pepper Sauce,Sauce,6 oz,$4.99,Food Bazaar,Brooklyn,Flatbush,$0.832,Food Bazaar,2026-06-07
+Walkerswood,Jerk BBQ Sauce,Sauce,17 oz,$6.49,Food Bazaar,Brooklyn,Flatbush,$0.382,Food Bazaar,2026-06-07
+Walkerswood,Traditional Jerk Seasoning,Seasoning,10 oz,$5.79,Western Beef,Bronx,Wakefield,$0.579,Western Beef,2026-06-07
+Walkerswood,Scotch Bonnet Pepper Sauce,Sauce,6 oz,$5.29,Western Beef,Bronx,Wakefield,$0.882,Western Beef,2026-06-07
+Walkerswood,Jerk BBQ Sauce,Sauce,17 oz,$6.99,Western Beef,Bronx,Wakefield,$0.411,Western Beef,2026-06-07
+Walkerswood,Traditional Jerk Seasoning,Seasoning,10 oz,$5.69,Key Food,Brooklyn,Crown Heights,$0.569,Key Food,2026-06-07
+Walkerswood,Scotch Bonnet Pepper Sauce,Sauce,6 oz,$5.19,Key Food,Brooklyn,Crown Heights,$0.865,Key Food,2026-06-07
+Walkerswood,Jerk BBQ Sauce,Sauce,17 oz,$6.79,Key Food,Brooklyn,Crown Heights,$0.399,Key Food,2026-06-07
+Walkerswood,Traditional Jerk Seasoning,Seasoning,10 oz,$5.89,ShopRite,Brooklyn,Canarsie,$0.589,ShopRite,2026-06-07
+Walkerswood,Scotch Bonnet Pepper Sauce,Sauce,6 oz,$5.39,ShopRite,Brooklyn,Canarsie,$0.898,ShopRite,2026-06-07
+Walkerswood,Jerk BBQ Sauce,Sauce,17 oz,$7.19,ShopRite,Brooklyn,Canarsie,$0.423,ShopRite,2026-06-07
+Walkerswood,Traditional Jerk Seasoning,Seasoning,10 oz,$5.99,Target,Bronx,Riverdale,$0.599,Target,2026-06-07
+Walkerswood,Scotch Bonnet Pepper Sauce,Sauce,6 oz,$5.49,Target,Bronx,Riverdale,$0.915,Target,2026-06-07
+Walkerswood,Jerk BBQ Sauce,Sauce,17 oz,$7.29,Target,Bronx,Riverdale,$0.429,Target,2026-06-07
+Chief Brand,Curry Powder,Seasoning,8 oz,$3.99,Food Bazaar,Brooklyn,Flatbush,$0.499,Food Bazaar,2026-06-07
+Chief Brand,Chicken Seasoning,Seasoning,6 oz,$2.99,Food Bazaar,Brooklyn,Flatbush,$0.498,Food Bazaar,2026-06-07
+Chief Brand,Garam Masala,Spice Blend,6 oz,$4.49,Food Bazaar,Brooklyn,Flatbush,$0.748,Food Bazaar,2026-06-07
+Chief Brand,Curry Powder,Seasoning,8 oz,$4.29,Western Beef,Bronx,Wakefield,$0.536,Western Beef,2026-06-07
+Chief Brand,Chicken Seasoning,Seasoning,6 oz,$3.19,Western Beef,Bronx,Wakefield,$0.532,Western Beef,2026-06-07
+Chief Brand,Garam Masala,Spice Blend,6 oz,$4.79,Western Beef,Bronx,Wakefield,$0.798,Western Beef,2026-06-07
+Chief Brand,Curry Powder,Seasoning,8 oz,$4.19,Key Food,Brooklyn,Crown Heights,$0.524,Key Food,2026-06-07
+Chief Brand,Chicken Seasoning,Seasoning,6 oz,$3.09,Key Food,Brooklyn,Crown Heights,$0.515,Key Food,2026-06-07
+Chief Brand,Garam Masala,Spice Blend,6 oz,$4.69,Key Food,Brooklyn,Crown Heights,$0.782,Key Food,2026-06-07
+Chief Brand,Curry Powder,Seasoning,8 oz,$4.39,ShopRite,Brooklyn,Canarsie,$0.549,ShopRite,2026-06-07
+Chief Brand,Chicken Seasoning,Seasoning,6 oz,$3.29,ShopRite,Brooklyn,Canarsie,$0.548,ShopRite,2026-06-07
+Chief Brand,Garam Masala,Spice Blend,6 oz,$4.89,ShopRite,Brooklyn,Canarsie,$0.815,ShopRite,2026-06-07
+Chief Brand,Curry Powder,Seasoning,8 oz,$4.49,Target,Bronx,Riverdale,$0.561,Target,2026-06-07
+Chief Brand,Chicken Seasoning,Seasoning,6 oz,$3.39,Target,Bronx,Riverdale,$0.565,Target,2026-06-07
+Chief Brand,Garam Masala,Spice Blend,6 oz,$4.99,Target,Bronx,Riverdale,$0.832,Target,2026-06-07
+Lasco,Food Drink Mix,Beverage,14 oz,$4.49,Food Bazaar,Brooklyn,Flatbush,$0.321,Food Bazaar,2026-06-07
+Lasco,Chocolate Drink Mix,Beverage,14 oz,$4.99,Food Bazaar,Brooklyn,Flatbush,$0.356,Food Bazaar,2026-06-07
+Lasco,Oats Porridge Mix,Breakfast,16 oz,$5.49,Food Bazaar,Brooklyn,Flatbush,$0.343,Food Bazaar,2026-06-07
+Lasco,Food Drink Mix,Beverage,14 oz,$4.79,Western Beef,Bronx,Wakefield,$0.342,Western Beef,2026-06-07
+Lasco,Chocolate Drink Mix,Beverage,14 oz,$5.29,Western Beef,Bronx,Wakefield,$0.378,Western Beef,2026-06-07
+Lasco,Oats Porridge Mix,Breakfast,16 oz,$5.79,Western Beef,Bronx,Wakefield,$0.362,Western Beef,2026-06-07
+Lasco,Food Drink Mix,Beverage,14 oz,$4.69,Key Food,Brooklyn,Crown Heights,$0.335,Key Food,2026-06-07
+Lasco,Chocolate Drink Mix,Beverage,14 oz,$5.19,Key Food,Brooklyn,Crown Heights,$0.371,Key Food,2026-06-07
+Lasco,Oats Porridge Mix,Breakfast,16 oz,$5.69,Key Food,Brooklyn,Crown Heights,$0.356,Key Food,2026-06-07
+Lasco,Food Drink Mix,Beverage,14 oz,$4.89,ShopRite,Brooklyn,Canarsie,$0.349,ShopRite,2026-06-07
+Lasco,Chocolate Drink Mix,Beverage,14 oz,$5.39,ShopRite,Brooklyn,Canarsie,$0.385,ShopRite,2026-06-07
+Lasco,Oats Porridge Mix,Breakfast,16 oz,$5.99,ShopRite,Brooklyn,Canarsie,$0.374,ShopRite,2026-06-07
+Lasco,Food Drink Mix,Beverage,14 oz,$4.99,Target,Bronx,Riverdale,$0.356,Target,2026-06-07
+Lasco,Chocolate Drink Mix,Beverage,14 oz,$5.49,Target,Bronx,Riverdale,$0.392,Target,2026-06-07
+Lasco,Oats Porridge Mix,Breakfast,16 oz,$6.09,Target,Bronx,Riverdale,$0.381,Target,2026-06-07
+Tropical Sun,Coconut Milk,Beverage,13.5 oz,$2.69,Food Bazaar,Brooklyn,Flatbush,$0.199,Food Bazaar,2026-06-07
+Tropical Sun,Basmati Rice,Rice,32 oz,$6.99,Food Bazaar,Brooklyn,Flatbush,$0.218,Food Bazaar,2026-06-07
+Tropical Sun,Hot Pepper Sauce,Sauce,10 oz,$3.99,Food Bazaar,Brooklyn,Flatbush,$0.399,Food Bazaar,2026-06-07
+Tropical Sun,Coconut Milk,Beverage,13.5 oz,$2.89,Western Beef,Bronx,Wakefield,$0.214,Western Beef,2026-06-07
+Tropical Sun,Basmati Rice,Rice,32 oz,$7.29,Western Beef,Bronx,Wakefield,$0.228,Western Beef,2026-06-07
+Tropical Sun,Hot Pepper Sauce,Sauce,10 oz,$4.19,Western Beef,Bronx,Wakefield,$0.419,Western Beef,2026-06-07
+Tropical Sun,Coconut Milk,Beverage,13.5 oz,$2.79,Key Food,Brooklyn,Crown Heights,$0.207,Key Food,2026-06-07
+Tropical Sun,Basmati Rice,Rice,32 oz,$7.19,Key Food,Brooklyn,Crown Heights,$0.225,Key Food,2026-06-07
+Tropical Sun,Hot Pepper Sauce,Sauce,10 oz,$4.09,Key Food,Brooklyn,Crown Heights,$0.409,Key Food,2026-06-07
+Tropical Sun,Coconut Milk,Beverage,13.5 oz,$2.99,ShopRite,Brooklyn,Canarsie,$0.221,ShopRite,2026-06-07
+Tropical Sun,Basmati Rice,Rice,32 oz,$7.49,ShopRite,Brooklyn,Canarsie,$0.234,ShopRite,2026-06-07
+Tropical Sun,Hot Pepper Sauce,Sauce,10 oz,$4.29,ShopRite,Brooklyn,Canarsie,$0.429,ShopRite,2026-06-07
+Tropical Sun,Coconut Milk,Beverage,13.5 oz,$3.09,Target,Bronx,Riverdale,$0.229,Target,2026-06-07
+Tropical Sun,Basmati Rice,Rice,32 oz,$7.59,Target,Bronx,Riverdale,$0.237,Target,2026-06-07
+Tropical Sun,Hot Pepper Sauce,Sauce,10 oz,$4.39,Target,Bronx,Riverdale,$0.439,Target,2026-06-07
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+"*Product prices were collected from retailer websites including Food Bazaar, Key Food, ShopRite, Western Beef, and Target during June 2026.",,,,,,,,,,

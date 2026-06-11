@@ -1,0 +1,29 @@
+﻿NYC Retail Availability,,,,,,,,
+25 store visits  |  5 brands  |  5 stores  |  Brooklyn (3) + Bronx (2)  |  All brands available online,,,,,,,,
+,,,,,,,,
+Brand,Store,Store Type,Borough,Neighborhood,Available Online?,# Products Found,# Categories,Notes
+Grace Foods,Food Bazaar,Supermarket,Brooklyn,Flatbush,Yes,5,4,Strong shelf presence
+Grace Foods,Western Beef,Supermarket,Bronx,Wakefield,Yes,5,4,Strong shelf presence
+Grace Foods,Key Food,Supermarket,Brooklyn,Crown Heights,Yes,5,4,Strong shelf presence
+Grace Foods,ShopRite,Supermarket,Brooklyn,Canarsie,Yes,4,3,Moderate presence
+Grace Foods,Target,Big Box Retailer,Bronx,Riverdale,Yes,3,2,Limited selection
+Walkerswood,Food Bazaar,Supermarket,Brooklyn,Flatbush,Yes,3,2,Premium seasoning products
+Walkerswood,Western Beef,Supermarket,Bronx,Wakefield,Yes,3,2,Premium seasoning products
+Walkerswood,Key Food,Supermarket,Brooklyn,Crown Heights,Yes,3,2,Premium seasoning products
+Walkerswood,ShopRite,Supermarket,Brooklyn,Canarsie,Yes,3,2,Premium seasoning products
+Walkerswood,Target,Big Box Retailer,Bronx,Riverdale,Yes,2,1,Limited premium selection
+Chief Brand,Food Bazaar,Supermarket,Brooklyn,Flatbush,Yes,3,2,Strong seasoning category
+Chief Brand,Western Beef,Supermarket,Bronx,Wakefield,Yes,3,2,Strong seasoning category
+Chief Brand,Key Food,Supermarket,Brooklyn,Crown Heights,Yes,3,2,Strong seasoning category
+Chief Brand,ShopRite,Supermarket,Brooklyn,Canarsie,Yes,2,1,Limited assortment
+Chief Brand,Target,Big Box Retailer,Bronx,Riverdale,Yes,2,1,Limited assortment
+Lasco,Food Bazaar,Supermarket,Brooklyn,Flatbush,Yes,3,2,Beverage-focused products
+Lasco,Western Beef,Supermarket,Bronx,Wakefield,Yes,3,2,Beverage-focused products
+Lasco,Key Food,Supermarket,Brooklyn,Crown Heights,Yes,3,2,Beverage-focused products
+Lasco,ShopRite,Supermarket,Brooklyn,Canarsie,Yes,2,1,Limited assortment
+Lasco,Target,Big Box Retailer,Bronx,Riverdale,Yes,2,1,Limited assortment
+Tropical Sun,Food Bazaar,Supermarket,Brooklyn,Flatbush,Yes,3,3,Diverse product categories
+Tropical Sun,Western Beef,Supermarket,Bronx,Wakefield,Yes,3,3,Diverse product categories
+Tropical Sun,Key Food,Supermarket,Brooklyn,Crown Heights,Yes,3,3,Diverse product categories
+Tropical Sun,ShopRite,Supermarket,Brooklyn,Canarsie,Yes,2,2,Moderate presence
+Tropical Sun,Target,Big Box Retailer,Bronx,Riverdale,Yes,2,2,Moderate presence
