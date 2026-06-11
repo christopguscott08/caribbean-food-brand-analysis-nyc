@@ -131,9 +131,9 @@ Dashboard visuals include:
 * Instagram Engagement Rate by Brand
 
 Excel Dashboard Screenshot
-
+![Excel Dashboard](Screenshots/Excel_Dashboard/01_excel_dashboard.png)
 Summary Scores Table
-
+![Summary Scores Table](Screenshots/Excel_Dashboard/02_summary_scores_table.png)
 ⸻
 
 SQL Analysis
@@ -165,7 +165,13 @@ ORDER BY total_products_found DESC;
 This query compares each brand’s physical retail presence with its digital audience strength.
 
 SQL Query Screenshots
+![SQL Average Price by Brand](Screenshots/SQL_Queries/03_sql_avg_price_by_brand.png)
 
+![SQL Retail Presence by Brand](Screenshots/SQL_Queries/04_sql_retail_presence_by_brand.png)
+
+![SQL Retail vs Social Reach](Screenshots/SQL_Queries/05_sql_retail_vs_social_reach.png)
+
+![SQL Brand Opportunity Score](Screenshots/SQL_Queries/06_sql_brand_opportunity_score.png)
 ⸻
 
 Key Findings
@@ -190,6 +196,9 @@ Recommendations
 
 Project Files
 
+## Project Files
+
+```text
 Caribbean Food Brand Competitive Analysis NYC
 │
 ├── Excel Dashboard
@@ -220,6 +229,7 @@ Caribbean Food Brand Competitive Analysis NYC
 │       └── 07_final_business_summary.png
 │
 └── README.md
+```
 
 ⸻
 
@@ -246,4 +256,4 @@ Final Conclusion
 This project shows how pricing, retail availability, and social media data can be combined to evaluate brand competitiveness in a specific local market. Grace Foods emerged as the strongest overall brand in the NYC Caribbean food market, while Walkerswood showed premium pricing strength and Chief Brand demonstrated strong audience engagement.
 
 The project highlights how data analytics can support retail strategy, brand positioning, and market opportunity analysis.
-
+![Final Business Summary](Screenshots/Final_Insights/07_final_business_summary.png)
